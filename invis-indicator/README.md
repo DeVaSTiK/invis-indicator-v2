@@ -1,4 +1,4 @@
-# Invis Indicator (Fabric, Minecraft 26.1.2)
+# Invis Indicator (Fabric, Minecraft 26.3)
 
 Клиентский мод: рисует настраиваемое кольцо (+ опционально ник) над игроками,
 у которых активен эффект невидимости. Не даёт «wallhack»/ESP:
@@ -21,7 +21,7 @@
 ./gradlew build
 ```
 
-Собранный джар будет в `build/libs/invis-indicator-1.0.0.jar`.
+Собранный джар будет в `build/libs/invis-indicator-1.1.0.jar`.
 Кидаешь его в папку `mods` вместе с Fabric API нужной версии.
 
 ## ВАЖНО: версия API может отличаться
